@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Compara Preço",
+    "slug": "compara-preco",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["android"],
+    "android": {
+      "package": "com.devtnbad.comparapreco",
+      "permissions": [
+        "CAMERA"
+      ]
+    }
+  }
+}
